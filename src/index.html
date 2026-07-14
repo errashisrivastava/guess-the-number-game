@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Number Guessing Game 🔮</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <h1>Mystery Number 🔮</h1>
+      <p class="subtitle">Can you guess the secret number between 1 and 100?</p>
+    </header>
+
+    <!-- Active Game Screen -->
+    <div id="game-screen" class="screen">
+      <div class="input-card">
+        <label for="guess-input" class="input-label">Enter your guess:</label>
+        <div class="input-row">
+          <input type="number" id="guess-input" min="1" max="100" placeholder="e.g. 50" autofocus autocomplete="off">
+          <button id="submit-btn" class="btn btn-primary">Guess! 🚀</button>
+        </div>
+      </div>
+      
+      <div class="stats-container">
+        <p class="stat-text">Guesses taken: <span id="guess-count" class="badge">0</span></p>
+      </div>
+
+      <div class="feedback-card">
+        <p id="feedback-msg" class="feedback-msg text-welcome">Welcome! The mystery number is chosen. Make your first guess to begin! Sparkles incoming! ✨</p>
+      </div>
+    </div>
+
+    <!-- Celebration Screen (hidden by default) -->
+    <div id="celebration-screen" class="screen hidden">
+      <div class="celebration-card">
+        <div class="trophy-icon">🏆</div>
+        <h2>You Got It! 🎉</h2>
+        <p id="win-feedback-msg" class="feedback-msg text-win">Amazing job! You guessed the secret number!</p>
+        <button id="restart-btn" class="btn btn-success">Play Again! 🔄</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
